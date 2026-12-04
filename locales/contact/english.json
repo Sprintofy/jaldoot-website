@@ -102,7 +102,7 @@
       "city": "Hadapsar, Pune - 411028",
       "btn": "Get Directions",
       "list1": "Showroom &amp; product demonstration available on request.",
-      "list2": "A product of Jaldoot &mdash; ISO 9001:2008 certified.",
+      "list2": "A product of Jaldoot &mdash; ISO 9001:2015 certified.",
       "list3": "Installation guidance and after-sales support across Maharashtra."
     }
   },
@@ -150,8 +150,8 @@
     "btnSend": "Send a message"
   },
   "footer": {
-    "companyDesc": "A product of Jaldoot &mdash; ISO 9001:2008 certified company.",
-    "isoCert": "ISO 9001:2008 Certified",
+    "companyDesc": "A product of Jaldoot &mdash; ISO 9001:2015 certified company.",
+    "isoCert": "ISO 9001:2015 Certified",
     "quickLinks": "Quick Links",
     "linkHome": "Home",
     "linkAbout": "About Us",

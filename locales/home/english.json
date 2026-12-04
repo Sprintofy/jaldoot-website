@@ -118,7 +118,7 @@
       "desc": "No brine, no regeneration cycle and no bag of salt to dispose of every month."
     },
     "card3": {
-      "name": "No Power Required",
+      "name": "Product required electricity ",
       "kicker": "Zero watts drawn",
       "desc": "Runs on the pressure already in your line, so there are no pumps to power or service."
     },
@@ -132,7 +132,7 @@
     "chipChemicals": "0 Chemicals",
     "chipTech": "4-in-1 Tech",
     "chipMaintenance": "0 Maintenance",
-    "chipIso": "ISO 9001:2008",
+    "chipIso": "ISO 9001:2015",
     "eyebrow": "Welcome to Jaldoot",
     "titlePart1": "What is ",
     "titlePart2": "Jaldoot",
@@ -251,9 +251,9 @@
     "titlePart1": "Real People. ",
     "titlePart2": "Real Results.",
     "sub": "Hear directly from the homeowners, farmers and factory owners who rely on Jaldoot every day.",
-    "quote1": "“My taps used to run thick with scale and the bathroom looked permanently stained. Six months with Jaldoot and the fittings are clean again. No salt, no filter changes.”",
-    "quote2": "“Scale was choking our drip lines every season and cutting yield. Jaldoot fixed the whole farm without a single chemical drum. Our water bills dropped too.”",
-    "quote3": "“We run a textile unit and scale on the boilers was a constant expense. Two Jaldoot units paid for themselves within the first year of downtime saved.”",
+    "quote1": "“Jaldoot Water Conditioner has made a positive difference in our nursery and plant growth. We are happy with the results!”",
+    "quote2": "“We are satisfied with the installation of the Jaldoot Water Conditioner at our hotel. The installation process was smooth, and we appreciate the service and support provided.”",
+    "quote3": "“Jaldoot Water Conditioner has helped us convert hard water into soft water within minutes. We are happy with the product and its performance.”",
     "seeAll": "See All Testimonials on YouTube"
   },
   "cta": {
@@ -318,8 +318,8 @@
     "mrDesc": "Company brochure with product range, technology and applications in Marathi."
   },
   "footer": {
-    "companyDesc": "Manufactured by Jaldoot — ISO 9001:2008 certified company specializing in advanced water conditioning technology.",
-    "isoCert": "ISO 9001:2008 Certified",
+    "companyDesc": "Manufactured by Jaldoot — ISO 9001:2015 certified company specializing in advanced water conditioning technology.",
+    "isoCert": "ISO 9001:2015 Certified",
     "quickLinks": "Quick Links",
     "linkHome": "Home",
     "linkAbout": "About Us",
