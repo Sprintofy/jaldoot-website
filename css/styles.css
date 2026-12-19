@@ -1530,3 +1530,18 @@ div#langMenu.absolute::before {
   height: 12px;
   pointer-events: auto;
 }
+
+
+.footer-credit {
+  margin: 0;
+  display: inline; /* keeps everything on one line */
+}
+
+.footer-sprintofy-btn {
+  display: inline;
+  padding: 0;
+  margin-left: 4px; /* controls the exact space between "by" and "sprintofy" */
+  border: none;
+  background: none;
+   
+}
