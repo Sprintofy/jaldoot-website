@@ -80,7 +80,7 @@
     "optPools": "Swimming pools &amp; golf",
     "optCom": "Commercial &amp; industrial",
     "optRo": "JWC for RO plants",
-    "optSolar": "Solar insect products / BuzzZap",
+    "optSolar": "Solar insect products / Jaldoot Solar Trap",
     "optOther": "Something else",
     "errInterest": "Please select an option",
     "labelMessage": "Your Message *",
@@ -138,7 +138,7 @@
     },
     "solar": {
       "title": "Solar Products",
-      "desc": "Solar insect killer, insect trap and the BuzzZap solar trap."
+      "desc": "Solar insect killer, insect trap and the Jaldoot solar trap."
     }
   },
   "cta": {
